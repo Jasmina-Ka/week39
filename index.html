@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My First Page</title>
+  <link rel="icon" href="images/favicon.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/4/4a/Airplane.png" type="image/png" sizes="32x32">
+  <style>
+.page-title{
+      text-align:center;
+      background:#87CEFA;     
+      color:#000;             
+      font-size:36px;
+      font-weight:bold;
+      margin:0;
+      padding:20px 0;
+    }
+
+
+.intro-text{
+      text-align:center;
+      font-size:18px;
+      line-height:1.6;
+      max-width:900px;
+      margin:24px auto 10px;
+      color:#333;
+    }
+.quote{
+      text-align:center;
+      font-size:20px;
+      margin:18px auto 26px;
+      max-width:800px;
+      color:#444;
+    }
+.quote strong em{ font-style:italic; }
+.hero-img{
+      display:block;
+      margin:18px auto 28px;
+      max-width:70%;
+      border-radius:10px;
+    }
+h2{
+      display:block;
+      width:100%;
+      text-align:center;
+      margin:28px 0 12px;
+    }
+.gallery{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:20px;
+      margin:10px 0 30px;
+    }
+.card{
+      text-align:center;
+      padding:6px;
+      border-radius:12px;
+      box-shadow:0 3px 10px rgba(0,0,0,.15);
+      width:230px;
+      background:#fff;
+    }
+.card img{
+      width:100%;
+      height:260px;
+      object-fit:cover;
+      border-radius:10px;
+      display:block;
+    }
+.card p{ margin:10px 0 6px; font-weight:600; }
+table{
+      border-collapse:collapse;
+      width:100%;
+      margin:12px 0 28px;
+    }
+caption{
+      font-weight:bold;
+      margin-bottom:10px;
+      text-align:center;
+      font-size:18px;
+    }
+th, td{
+      border:1px solid #555;
+      padding:10px;
+      text-align:center;
+    }
+thead{ background:#222; color:#fff; }
+tbody tr:nth-child(even){ background:#f2f2f2; }
+tbody tr:hover{ background:#ddd; }
+
+a{ color:#0b5bd3; text-decoration:none; }
+a:hover{ text-decoration:underline; }
+
+.site-footer{
+      background:#87CEFA;   
+      color:#000;           
+      text-align:center;
+      padding:14px 0;
+      margin-top:30px;
+      font-weight:bold;
+    }
+    @media (max-width: 900px){
+      .card{ width:45%; }
+      .hero-img{ max-width:90%; }
+    }
+    @media (max-width: 520px){
+      .card{ width:100%; }
+      table{ font-size:14px; }
+    }
+.site-footer a{
+  color:#000;          
+  font-weight:bold;
+  text-decoration:none;
+}
+.site-footer a:hover{
+  text-decoration:underline;
+}
+  </style>
+</head>
+<body>
+  <h1 class="page-title">My Hobby: Traveling</h1>
+  <p class="intro-text">
+    Traveling is my biggest passion because it allows me to explore new places, discover different
+    cultures, and meet people from all over the world. Every trip gives me unforgettable memories
+    and new experiences. I am especially excited about our upcoming journey to Paris, a city full
+    of history, art, and romance. I can’t wait to see all the wonderful sights and enjoy this adventure!
+  </p>
+  <p class="quote">
+    <strong><em>"The world is a book, and those who do not travel read only one page." – Saint Augustine</em></strong>
+  </p>
+  <img src="images/travel.jpg" alt="World Landmarks" class="hero-img"/>
+  <h2>My Travel Photos</h2>
+  <div class="gallery">
+    <div class="card">
+      <img src="images/eiffel.jpg" alt="Eiffel Tower"/>
+      <p>Eiffel Tower</p>
+    </div>
+    <div class="card">
+      <img src="images/arc.jpg" alt="Arc de Triomphe"/>
+      <p>Arc de Triomphe</p>
+    </div>
+    <div class="card">
+      <img src="images/louvre.jpg" alt="Louvre Museum"/>
+      <p>Louvre Museum</p>
+    </div>
+  </div>
+  <h2>My Friends</h2>
+  <table>
+    <caption>Friends List</caption>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Anna</td><td>22</td></tr>
+      <tr><td>Marko</td><td>25</td></tr>
+      <tr><td>Elena</td><td>21</td></tr>
+    </tbody>
+  </table>
+  <h2>Paris Travel Schedule</h2>
+  <table>
+    <caption>Weekly Timetable – Paris Trip</caption>
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Morning</th>
+        <th>Afternoon</th>
+        <th>Evening</th>
+        <th>Website</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Monday</td>
+        <td>Eiffel Tower</td>
+        <td colspan="2">Lunch Break at Champs-Élysées</td>
+        <td><a href="https://www.toureiffel.paris/en" target="_blank" rel="noopener noreferrer">Visit site</a></td>
+      </tr>
+      <tr>
+        <td>Tuesday</td>
+        <td>Louvre Museum</td>
+        <td>Seine River Cruise</td>
+        <td>Latin Quarter Walk</td>
+        <td><a href="https://www.louvre.fr/en" target="_blank" rel="noopener noreferrer">Visit site</a></td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>Notre Dame Cathedral</td>
+        <td>Sainte-Chapelle</td>
+        <td>Montmartre</td>
+        <td><a href="https://www.notredamedeparis.fr/en/" target="_blank" rel="noopener noreferrer">Visit site</a></td>
+      </tr>
+      <tr>
+        <td>Thursday</td>
+        <td>Versailles Palace</td>
+        <td colspan="2">Gardens of Versailles</td>
+        <td><a href="https://en.chateauversailles.fr/" target="_blank" rel="noopener noreferrer">Visit site</a></td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td>Orsay Museum</td>
+        <td>Luxembourg Gardens</td>
+        <td>Moulin Rouge Show</td>
+        <td><a href="https://www.musee-orsay.fr/en" target="_blank" rel="noopener noreferrer">Visit site</a></td>
+      </tr>
+      <tr>
+        <td>Saturday</td>
+        <td>Sacré-Cœur Basilica</td>
+        <td>Shopping at Le Marais</td>
+        <td>Seine by Night</td>
+        <td><a href="https://www.sacre-coeur-montmartre.com/english/" target="_blank" rel="noopener noreferrer">Visit site</a></td>
+      </tr>
+      <tr>
+        <td>Sunday</td>
+        <td colspan="3">Relax Day – Café Culture</td>
+        <td><a href="https://en.parisinfo.com/" target="_blank" rel="noopener noreferrer">Visit site</a></td>
+      </tr>
+    </tbody>
+  </table>
+<footer class="site-footer">Made with ❤️ for our Paris Trip</footer>
+<a href="https://github.com/Jasmina-Ka" target="_blank" rel="noopener noreferrer">Jasmina-Ka on GitHub</a>
+</footer>
+</body>
+</html>
